@@ -1,0 +1,5 @@
+{
+  "name": "ProBreakdown - v2.0",
+  "description": "Một công cụ thông minh giúp chia nhỏ các quy trình kinh doanh phức tạp thành các đơn vị công việc (work units) nguyên tử, có thể hành động được, sử dụng phương pháp WBS và Gemini AI.",
+  "requestFramePermissions": []
+}
